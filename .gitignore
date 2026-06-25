@@ -1,0 +1,18 @@
+# Large binary files (if you add them later)
+*.psd
+*.ai
+*.sketch
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Backup files
+*_backup.html
+
+# Node (if you add npm later)
+node_modules/
